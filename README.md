@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Mahmoud Ahmed 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b91c1c,50:1e3a8a,100:0f172a&height=220&section=header&text=Mahmoud%20Ahmed&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer&descAlignY=58&descSize=20" width="100%" alt="Mahmoud Ahmed — Full Stack .NET Developer"/>
 
-### Full Stack .NET Developer
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=E11D48&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;Clean+Architecture+%7C+CQRS;Angular+%7C+ASP.NET+Core;Your+friendly+neighborhood+developer" alt="Typing intro"/>
 
-Building clean, production-ready web applications with **ASP.NET Core**, **Clean Architecture**, **CQRS**, and **Angular**.
+Building clean, production-ready web applications with **ASP.NET Core**, **Clean Architecture**, **CQRS**, and **Angular**. 🕷️
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MahmoudAhmed)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:MahmoudAhmed2005@gmail.com)

@@ -79,6 +79,7 @@ Multi-vendor e-commerce marketplace built as an ITI graduation project.
 
 - **ITI** — Full Stack .NET Core (2025 & 2026)
 - **DEPI** — Full Stack .NET Core (2025)
+- **DEPI** — Business English Track, Berlitz Egypt (2025)
 
 ---
 

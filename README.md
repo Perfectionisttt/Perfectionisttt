@@ -6,6 +6,7 @@
 
 Building clean, production-ready web applications with **ASP.NET Core**, **Clean Architecture**, **CQRS**, and **Angular**. 🕷️
 
+<a href="https://portfolio-alpha-coral-87.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/mahmoud-ahmed-4b921842a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:MahmoudAhmed2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Perfectionisttt"><img src="https://img.shields.io/badge/GitHub-Perfectionisttt-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>

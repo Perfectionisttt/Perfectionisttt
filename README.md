@@ -86,9 +86,9 @@ Multi-vendor e-commerce marketplace built as an ITI graduation project.
 
 <div align="center">
 
-![Mahmoud's GitHub stats](https://github-readme-stats.vercel.app/api?username=Perfectionisttt&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Perfectionisttt&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Perfectionisttt&layout=compact&theme=tokyonight&hide_border=true)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Perfectionisttt&theme=tokyo-night&hide_border=true)
 
 </div>
 
